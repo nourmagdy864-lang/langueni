@@ -20,6 +20,9 @@
   function total() {
     return items.reduce(function (s, it) { return s + it.price * it.qty; }, 0);
   }
+  function hasWt() {
+    return items.some(function (it) { return it.wt; });
+  }
   function count() {
     return items.reduce(function (s, it) { return s + it.qty; }, 0);
   }
@@ -41,7 +44,7 @@
       var raw = localStorage.getItem(STORE);
       if (raw) {
         var a = JSON.parse(raw);
-        if (Array.isArray(a)) items = a.filter(function (x) { return x && x.name && x.price > 0 && x.qty > 0; });
+        if (Array.isArray(a)) items = a.filter(function (x) { return x && x.name && x.price >= 0 && x.qty > 0; });
       }
     } catch (e) { items = []; }
   }
@@ -64,10 +67,10 @@
     $$('.it').forEach(function (el, i) {
       var nm = $('.nm', el), pr = $('.pr', el);
       if (!nm || !pr) return;
-      var price = parseInt(pr.textContent.replace(/[^\d]/g, ''), 10);
-      if (!price) return;
+      var price = parseInt(pr.textContent.replace(/[^\d]/g, ''), 10) || 0;
+      if (!price && !pr.classList.contains('wt')) return;
       var name = nm.textContent.trim();
-      rows.push({ name: name, price: price, el: el });
+      rows.push({ name: name, price: price, wt: !price, el: el });
 
       el.classList.add('has-qc');
       var qc = document.createElement('span');
@@ -95,7 +98,7 @@
     if (!r) return;
     var it = find(i);
     if (it) { it.qty = Math.min(99, it.qty + (n || 1)); }
-    else { items.push({ i: i, name: r.name, price: r.price, qty: n || 1 }); }
+    else { items.push({ i: i, name: r.name, price: r.price, wt: !!r.wt, qty: n || 1 }); }
     save(); paint();
   }
   function dec(i) {
@@ -130,7 +133,7 @@
     if (n > 0) {
       dock.classList.add('cart');
       dockLabel.innerHTML = 'السلة · <span class="dc">' + countLabel(items.length) +
-        '</span> · ' + money(total()) + ' <i>ج</i>';
+        '</span> · ' + money(total()) + ' <i>ج</i>' + (hasWt() ? ' <span class="dwt">+ وزن</span>' : '');
     } else {
       dock.classList.remove('cart');
       dockLabel.innerHTML = 'اطلب على واتساب';
@@ -153,8 +156,8 @@
   function lineHTML(it, k) {
     return '<div class="cline" data-i="' + it.i + '" style="transition-delay:' + (k * 34) + 'ms">' +
       '<p class="cn">' + it.name + '</p>' +
-      '<span class="cl">' + money(it.price * it.qty) + ' <i>ج</i></span>' +
-      '<p class="cu">' + money(it.price) + ' ج للصنف' +
+      '<span class="cl">' + (it.wt ? 'بالوزن' : money(it.price * it.qty) + ' <i>ج</i>') + '</span>' +
+      '<p class="cu">' + (it.wt ? 'حسب الوزن' : money(it.price) + ' ج للصنف') +
         ' · <button class="cx" type="button" data-i="' + it.i + '">حذف</button></p>' +
       '<span class="cq">' +
         '<button class="minus" type="button" data-i="' + it.i + '" aria-label="قلل ' + it.name + '">−</button>' +
@@ -252,11 +255,16 @@
     L.push('');
     L.push('الطلب:');
     items.forEach(function (it, k) {
-      L.push((k + 1) + '. ' + it.name + ' — ' + it.qty + ' × ' + money(it.price) +
-        ' = ' + money(it.price * it.qty) + ' ج');
+      if (it.wt) {
+        L.push((k + 1) + '. ' + it.name + ' — ' + it.qty + ' × حسب الوزن');
+      } else {
+        L.push((k + 1) + '. ' + it.name + ' — ' + it.qty + ' × ' + money(it.price) +
+          ' = ' + money(it.price * it.qty) + ' ج');
+      }
     });
     L.push('');
     L.push('الإجمالي: ' + money(total()) + ' ج');
+    if (hasWt()) L.push('(الأصناف بالوزن بتتحسب على حدة، مش داخلة في الإجمالي)');
     L.push('');
     L.push('التوصيل بيختلف حسب المنطقة، وبنأكد الميعاد والتفاصيل هنا على واتساب.');
     return L.join('\n');
