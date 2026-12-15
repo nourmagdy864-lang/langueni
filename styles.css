@@ -474,4 +474,5 @@ html.noanim .cback{transition:none!important}
 /* ---------- market-price notice in the order form ---------- */
 .cprice{margin:4px 0 2px;padding:9px 12px;border-radius:11px;text-align:center;
   background:rgba(190,5,9,.07);border:1px solid rgba(190,5,9,.24);
-  color:var(--brick);font-size:11.5px;font-weight:800;line-height:1.6}
+  color:var(--brick);font-size:11.5px;font-weight:700;line-height:1.6}
+.cprice b{display:block;margin-top:1px;font-size:12.5px;font-weight:800}
