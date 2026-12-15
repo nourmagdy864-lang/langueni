@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF4E7">
+<meta name="description" content="مطبخ لينجويني — أكل بيتي في الإسكندرية. منيو كامل بالأسعار، توصيل لجميع المناطق، وعزومات ومناسبات.">
+<title>مطبخ لينجويني — أكل بيتي في الإسكندرية</title>
+<link rel="icon" href="img/touch.png">
+<link rel="apple-touch-icon" href="img/touch.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true"></div>
+<div class="prog" aria-hidden="true"></div>
+
+<header>
+  <div class="bar">
+    <span class="brand">
+      <span class="bmark"><img src="img/badge.webp" width="512" height="512" alt=""></span>
+      <span class="wm" data-b="wm"><span class="w1">مطبخ</span><span class="w2">لينجويني</span></span>
+    </span>
+    <div class="hactions">
+      <button class="hbtn" id="cartBtn" type="button" aria-label="سلة الطلب">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.2l1.5 9.2a2 2 0 0 0 2 1.7h6.9a2 2 0 0 0 2-1.6L19 7H6"/><circle cx="9.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>
+        <span class="cnum" id="cartNum">0</span>
+      </button>
+      <a class="hbtn" href="https://wa.me/201117746682" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.9a8.1 8.1 0 1 1-4.2 15l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 0 1 12 3.9z"/><path d="M9.4 7.4c.2 0 .4.1.5.3l.8 1.9c.1.2 0 .4-.1.5l-.6.7c-.1.2-.2.3 0 .6.5.9 1.3 1.7 2.3 2.2.3.1.4.1.6-.1l.6-.7c.1-.2.3-.2.5-.1l1.8.9c.2.1.3.2.3.4 0 .4-.2 1.4-.8 1.8-.5.4-1.2.5-1.9.3-1.9-.5-4.2-2.7-4.7-4.6-.2-.7 0-1.4.4-1.9.4-.5 1-.6 1.3-.6z"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="shot" src="img/hero.jpg" alt="دبابيس فراخ مشوية في طبق فخار">
+  <div class="veil"></div>
+  <div class="hero-inner">
+    <p class="eyebrow"><bdi dir="ltr">Alexandria · Home Kitchen</bdi></p>
+    <h1 data-b="full">مطبخ لينجويني</h1>
+    <p class="tag" data-b="tagline">مذاق شهي .. وجودة عالية</p>
+    <ul class="hero-meta">
+      <li>توصيل لجميع مناطق الإسكندرية</li>
+      <li>الحجز قبلها بيوم</li>
+    </ul>
+  </div>
+</section>
+
+<section class="seal-band">
+  <div class="lede rv">
+    <div class="rule"></div>
+    <p>منيو جديد وأسعار جديدة. كل حاجة بتتحضّر في المطبخ يوم بيوم بإيد الشيف هند، <b>من الكفتة والشيش طاووق لحد المحشي والصواني</b>، بنفس النضافة والاهتمام اللي توصلك بأحلى طعم.</p>
+  </div>
+</section>
+
+<div class="duo rv">
+  <figure><img src="img/duoA.jpg" alt="كفتة مشوية"></figure>
+  <figure><img src="img/duoB.jpg" alt="محشي ورق عنب"></figure>
+</div>
+
+<section class="menu">
+  <div class="menu-head rv">
+    <p class="eyebrow"><bdi dir="ltr">Menu</bdi></p>
+    <h2>المنيو</h2>
+    <p class="note">الأسعار بالجنيه المصري، وقابلة للتغيير حسب أسعار السوق. اضغط <b class="plus-i">+</b> جنب أي صنف عشان تضيفه للسلة.</p>
+  </div>
+
+  <div class="rail-wrap">
+    <nav class="rail" aria-label="أقسام المنيو">
+      <a href="#meats">لحوم وفراخ</a>
+      <a href="#trays">صواني</a>
+      <a href="#mahshi">محاشي</a>
+      <a href="#rice">أرز</a>
+      <a href="#apps">مقبلات</a>
+      <a href="#fish">أسماك</a>
+    </nav>
+  </div>
+
+  <div class="cat" id="meats">
+    <div class="cat-head"><span class="idx">01</span><h3>اللحوم والفراخ</h3><span class="count">22 صنف</span></div>
+    <div class="rule"></div>
+    <div class="it"><span class="nm">نصف كيلو كفتة مشوي</span><span class="dots"></span><span class="pr">300<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو بانيه محمر</span><span class="dots"></span><span class="pr">220<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو بوفتيك</span><span class="dots"></span><span class="pr">600<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو شيش طاووق</span><span class="dots"></span><span class="pr">200<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو سجق</span><span class="dots"></span><span class="pr">280<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو كوردون بلو</span><span class="dots"></span><span class="pr">240<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو لحمة مشوية</span><span class="dots"></span><span class="pr">500<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو استربس</span><span class="dots"></span><span class="pr">230<i>ج</i></span></div>
+    <div class="it"><span class="nm">حمام كداب (2 قطعة)</span><span class="dots"></span><span class="pr">350<i>ج</i></span></div>
+    <div class="it"><span class="nm">فرخة مشوية</span><span class="dots"></span><span class="pr">390<i>ج</i></span></div>
+    <div class="it"><span class="nm">جوز حمام فريك</span><span class="dots"></span><span class="pr">430<i>ج</i></span></div>
+    <div class="it"><span class="nm">جوز حمام أرز</span><span class="dots"></span><span class="pr">400<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو لحمة بالبصل</span><span class="dots"></span><span class="pr">480<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو كباب حلة</span><span class="dots"></span><span class="pr">450<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو بيكاتا فراخ</span><span class="dots"></span><span class="pr">450<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو بيكاتا لحمة</span><span class="dots"></span><span class="pr">600<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو كبدة إسكندراني</span><span class="dots"></span><span class="pr">190<i>ج</i></span></div>
+    <div class="it"><span class="nm">فرخة تكا</span><span class="dots"></span><span class="pr">400<i>ج</i></span></div>
+    <div class="it"><span class="nm">فرخة بالبصل والخضروات</span><span class="dots"></span><span class="pr">450<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو دبابيس منعش</span><span class="dots"></span><span class="pr">180<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو كفتة داوود باشا</span><span class="dots"></span><span class="pr">250<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو كفتة أرز</span><span class="dots"></span><span class="pr">200<i>ج</i></span></div>
+  </div>
+
+  <div class="cat" id="trays">
+    <div class="cat-head"><span class="idx">02</span><h3>الصواني والطواجن</h3><span class="count">11 صنف</span></div>
+    <div class="rule"></div>
+    <div class="it"><span class="nm">مكرونة بشاميل</span><span class="dots"></span><span class="pr">450<i>ج</i></span></div>
+    <div class="it"><span class="nm">نجرسكو</span><span class="dots"></span><span class="pr">500<i>ج</i></span></div>
+    <div class="it"><span class="nm">لازانيا</span><span class="dots"></span><span class="pr">450<i>ج</i></span></div>
+    <div class="it"><span class="nm">رقاق</span><span class="dots"></span><span class="pr">380<i>ج</i></span></div>
+    <div class="it"><span class="nm">جلاش باللحمة</span><span class="dots"></span><span class="pr">380<i>ج</i></span></div>
+    <div class="it"><span class="nm">بسطرمة</span><span class="dots"></span><span class="pr">400<i>ج</i></span></div>
+    <div class="it"><span class="nm">طاجن فريك باللحمة</span><span class="dots"></span><span class="pr">450<i>ج</i></span></div>
+    <div class="it"><span class="nm">طاجن فريك بالكبد</span><span class="dots"></span><span class="pr">350<i>ج</i></span></div>
+    <div class="it"><span class="nm">طاجن فريك سادة</span><span class="dots"></span><span class="pr">200<i>ج</i></span></div>
+    <div class="it"><span class="nm">أرز معمر باللحمة</span><span class="dots"></span><span class="pr">350<i>ج</i></span></div>
+    <div class="it"><span class="nm">أرز معمر سادة</span><span class="dots"></span><span class="pr">180<i>ج</i></span></div>
+  </div>
+
+  <div class="cat" id="mahshi">
+    <div class="cat-head"><span class="idx">03</span><h3>المحاشي والممبار</h3><span class="count">4 أصناف</span></div>
+    <div class="rule"></div>
+    <div class="it"><span class="nm">كيلو محشي ورق عنب</span><span class="dots"></span><span class="pr">250<i>ج</i></span></div>
+    <div class="it"><span class="nm">كيلو كرنب</span><span class="dots"></span><span class="pr">180<i>ج</i></span></div>
+    <div class="it"><span class="nm">كيلو محشي مشكل</span><span class="dots"></span><span class="pr">180<i>ج</i></span></div>
+    <div class="it"><span class="nm">كيلو ممبار صافي بعد السلق</span><span class="dots"></span><span class="pr">400<i>ج</i></span></div>
+  </div>
+
+  <div class="cat" id="rice">
+    <div class="cat-head"><span class="idx">04</span><h3>الأرز والإضافات</h3><span class="count">5 أصناف</span></div>
+    <div class="rule"></div>
+    <div class="it"><span class="nm">أرز أبيض</span><span class="dots"></span><span class="pr">60<i>ج</i></span></div>
+    <div class="it"><span class="nm">أرز بالشعرية</span><span class="dots"></span><span class="pr">75<i>ج</i></span></div>
+    <div class="it"><span class="nm">أرز بسمتي سادة</span><span class="dots"></span><span class="pr">100<i>ج</i></span></div>
+    <div class="it"><span class="nm">أرز بالكبد والقوانص والزبيب والسوداني</span><span class="dots"></span><span class="pr">350<i>ج</i></span></div>
+    <div class="it"><span class="nm">أرز صيادية</span><span class="dots"></span><span class="pr">80<i>ج</i></span></div>
+  </div>
+
+  <div class="cat" id="apps">
+    <div class="cat-head"><span class="idx">05</span><h3>المقبلات والأصناف المميزة</h3><span class="count">8 أصناف</span></div>
+    <div class="rule"></div>
+    <div class="it"><span class="nm">نصف كيلو كبيبة</span><span class="dots"></span><span class="pr">220<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو سمبوسك فراخ</span><span class="dots"></span><span class="pr">190<i>ج</i></span></div>
+    <div class="it"><span class="nm">نصف كيلو سمبوسك لحمة</span><span class="dots"></span><span class="pr">200<i>ج</i></span></div>
+    <div class="it"><span class="nm">بطاطس محشية لحمة مفرومة</span><span class="dots"></span><span class="pr">275<i>ج</i></span></div>
+    <div class="it"><span class="nm">كوسة بالبشاميل</span><span class="dots"></span><span class="pr">430<i>ج</i></span></div>
+    <div class="it"><span class="nm">مسقعة سادة</span><span class="dots"></span><span class="pr">200<i>ج</i></span></div>
+    <div class="it"><span class="nm">مسقعة باللحمة المفرومة</span><span class="dots"></span><span class="pr">350<i>ج</i></span></div>
+    <div class="it"><span class="nm">كوسة محشية لحمة مفرومة</span><span class="dots"></span><span class="pr">270<i>ج</i></span></div>
+  </div>
+
+  <div class="market rv" id="fish">
+    <p class="eyebrow"><bdi dir="ltr">Market price</bdi></p>
+    <h4>الأسماك بسعر السوق</h4>
+    <p>أصناف الأسماك بتتغيّر يوم بيوم حسب السوق، عشان كده مالهاش سعر ثابت ومش بتتحسب في إجمالي السلة. اسألنا على الواتساب عن أصناف النهارده وسعرها.</p>
+    <a href="https://wa.me/201117746682">اسأل عن أسعار النهارده ←</a>
+  </div>
+</section>
+
+<section class="strip rv">
+  <figure><img src="img/strip1.jpg" alt="فراخ بالخضار والفلفل"></figure>
+  <figure><img src="img/strip2.jpg" alt="سجق في طاجن فخار"></figure>
+  <figure><img src="img/strip3.jpg" alt="فرخة مشوية مع الأرز"></figure>
+</section>
+
+<section class="catering">
+  <div class="media"><img src="img/cater.jpg" alt="صواني وطواجن لعزومة"></div>
+  <div class="body rv">
+    <p class="eyebrow"><bdi dir="ltr">Catering</bdi></p>
+    <h2>عزومات ومناسبات</h2>
+    <p>بنحضّر وجبات يومية وعائلية، وعقيقة، وعشا عروسة، وعزومات ومناسبات كبيرة. بنجهّز الطلب على مهله عشان يوصلك زي ما تحب.</p>
+    <ul class="chips">
+      <li>وجبات يومية</li>
+      <li>وجبات عائلية</li>
+      <li>عقيقة</li>
+      <li>عشا عروسة</li>
+      <li>عزومات ومناسبات</li>
+    </ul>
+    <p class="deadline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 1.8" stroke-linecap="round"/></svg> الحجز قبلها بيوم على الأقل <span>· عشان نجهّز الطلب كامل</span></p>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <img class="shot" src="img/order.jpg" alt="فرخة مشوية وصينية بشاميل">
+  <div class="body rv">
+    <p class="eyebrow"><bdi dir="ltr">Order</bdi></p>
+    <h2>اطلب أو احجز</h2>
+    <p>اختار أصنافك من المنيو، والسلة بتجهّزلك رسالة واتساب فيها الطلب كامل بالكميات والإجمالي. ابعت الرسالة وإحنا نأكدلك الطلب.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/201117746682"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.9a8.1 8.1 0 1 1-4.2 15l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 0 1 12 3.9z"/><path d="M9.4 7.4c.2 0 .4.1.5.3l.8 1.9c.1.2 0 .4-.1.5l-.6.7c-.1.2-.2.3 0 .6.5.9 1.3 1.7 2.3 2.2.3.1.4.1.6-.1l.6-.7c.1-.2.3-.2.5-.1l1.8.9c.2.1.3.2.3.4 0 .4-.2 1.4-.8 1.8-.5.4-1.2.5-1.9.3-1.9-.5-4.2-2.7-4.7-4.6-.2-.7 0-1.4.4-1.9.4-.5 1-.6 1.3-.6z"/></svg> كلّمنا على واتساب · <bdi dir="ltr">0111 774 6682</bdi></a>
+    </div>
+    <p class="fine">توصيل لجميع مناطق الإسكندرية · الحجز قبلها بيوم على الأقل · التوصيل حسب المنطقة وكل تفاصيله على واتساب · الأسعار قابلة للتغيير حسب أسعار السوق</p>
+  </div>
+</section>
+
+<footer>
+  <div class="fbrand">
+    <span class="fseal"><img src="img/badge.webp" width="512" height="512" alt=""></span>
+    <span class="fm"><span class="w1">مطبخ</span><span class="w2">لينجويني</span></span>
+  </div>
+  <p class="ftag" data-b="sign">أكل بيتي بطعام زمان</p>
+  <p class="fmeta"><b>واتساب:</b> <bdi dir="ltr">0111 774 6682</bdi><br>الإسكندرية · توصيل لجميع المناطق<br><a href="https://www.facebook.com/Langueni/">صفحتنا على فيسبوك</a></p>
+  <p class="copy">الأسعار قابلة للتغيير حسب أسعار السوق · © 2026 <span data-b="full">مطبخ لينجويني</span></p>
+</footer>
+
+<div class="cwrap" hidden aria-hidden="true">
+  <div class="cback"></div>
+  <aside class="csheet" role="dialog" aria-modal="true" aria-labelledby="ctitle">
+    <div class="cgrab"></div>
+    <div class="chead">
+      <h2 id="ctitle">سلة الطلب</h2>
+      <span class="ccount"></span>
+      <button class="cclose" type="button" aria-label="إغلاق السلة">×</button>
+    </div>
+    <div class="cbody">
+      <div class="clines"></div>
+      <div class="ctot"><span>الإجمالي</span><b>0 <i>ج</i></b></div>
+      <p class="cnote">الأسماك بسعر السوق مش في الإجمالي، بنأكدها معاك على واتساب.</p>
+      <form class="cform" novalidate>
+        <label class="fld">
+          <span class="lb">الاسم</span>
+          <input name="name" type="text" autocomplete="name" placeholder="اسمك">
+          <span class="hint">اكتب اسمك</span>
+        </label>
+        <label class="fld">
+          <span class="lb">الموبايل</span>
+          <input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx">
+          <span class="hint">رقم الموبايل مش مظبوط</span>
+        </label>
+        <label class="fld">
+          <span class="lb">العنوان أو المنطقة</span>
+          <input name="addr" type="text" autocomplete="street-address" placeholder="المنطقة والعنوان">
+          <span class="hint">اكتب المنطقة أو العنوان</span>
+        </label>
+        <label class="fld">
+          <span class="lb">ملاحظات <em>(اختياري)</em></span>
+          <textarea name="note" rows="2" placeholder="أي تفاصيل تحب تقولها"></textarea>
+        </label>
+      </form>
+    </div>
+    <div class="cfoot">
+      <p class="chint">كمّل الاسم والموبايل والعنوان الأول.</p>
+      <p class="cfine">التوصيل حسب المنطقة، وكل التفاصيل بنأكدها على واتساب.</p>
+      <button class="btn csubmit" type="button">استكمال الطلب</button>
+    </div>
+  </aside>
+</div>
+
+<div class="dock">
+  <a class="btn" href="https://wa.me/201117746682"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.9a8.1 8.1 0 1 1-4.2 15l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 0 1 12 3.9z"/><path d="M9.4 7.4c.2 0 .4.1.5.3l.8 1.9c.1.2 0 .4-.1.5l-.6.7c-.1.2-.2.3 0 .6.5.9 1.3 1.7 2.3 2.2.3.1.4.1.6-.1l.6-.7c.1-.2.3-.2.5-.1l1.8.9c.2.1.3.2.3.4 0 .4-.2 1.4-.8 1.8-.5.4-1.2.5-1.9.3-1.9-.5-4.2-2.7-4.7-4.6-.2-.7 0-1.4.4-1.9.4-.5 1-.6 1.3-.6z"/></svg> اطلب على واتساب</a>
+</div>
+
+<script src="app.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>
