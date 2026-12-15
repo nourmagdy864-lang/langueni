@@ -296,10 +296,10 @@ footer .fmeta a{color:var(--brick);font-weight:700;border-bottom:1px solid rgba(
 footer .copy{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);text-align:center;
   font-size:11.5px;color:var(--ink2);opacity:.92;line-height:1.9}
 footer .copy span{font-family:'Baloo Bhaijaan 2',serif;font-weight:700;font-size:12.5px;color:var(--ink);opacity:1}
-footer .credit{margin-top:8px;font-size:10.5px;color:var(--ink2);opacity:.72;text-align:center;line-height:1.8}
-footer .credit a{color:inherit;border-bottom:1px solid rgba(190,5,9,.26);padding:3px 1px;
+footer .credit{margin-top:8px;font-size:10.5px;color:var(--brick);text-align:center;line-height:1.8}
+footer .credit a{color:inherit;border-bottom:1px solid rgba(190,5,9,.34);padding:3px 1px;
   transition:color .25s var(--ease),border-color .25s var(--ease)}
-footer .credit a:hover,footer .credit a:focus-visible{color:var(--brick);border-bottom-color:rgba(190,5,9,.55)}
+footer .credit a:hover,footer .credit a:focus-visible{color:var(--brick-d);border-bottom-color:var(--brick-d)}
 
 /* ---------- mobile order dock ---------- */
 .dock{position:fixed;inset-inline:0;bottom:0;z-index:35;
