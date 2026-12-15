@@ -256,7 +256,7 @@
     L.push('الطلب:');
     items.forEach(function (it, k) {
       if (it.wt) {
-        L.push((k + 1) + '. ' + it.name + ' — ' + it.qty + ' × حسب الوزن');
+        L.push((k + 1) + '. ⚖️ ' + it.name + ' — ' + it.qty + ' × حسب الوزن');
       } else {
         L.push((k + 1) + '. ' + it.name + ' — ' + it.qty + ' × ' + money(it.price) +
           ' = ' + money(it.price * it.qty) + ' ج');
@@ -264,7 +264,7 @@
     });
     L.push('');
     L.push('الإجمالي: ' + money(total()) + ' ج');
-    if (hasWt()) L.push('(الأصناف بالوزن بتتحسب على حدة، مش داخلة في الإجمالي)');
+    if (hasWt()) L.push('⚖️ = صنف بالوزن، سعره بيتحدد على الميزان، ومش داخل في الإجمالي.');
     L.push('');
     L.push('التوصيل بيختلف حسب المنطقة، وبنأكد الميعاد والتفاصيل هنا على واتساب.');
     return L.join('\n');
